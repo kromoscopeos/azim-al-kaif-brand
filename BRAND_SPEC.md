@@ -63,7 +63,7 @@ See `brand-tokens.json` for machine-readable values.
 
 ## 5. Package Directory Map
 - `brand-tokens.json` — All colors, typography, and SAMA Saudi Riyal vector path in JSON.
-- `logos/svg/` — Clean 148-anchor heritage cezve emblem SVGs (Main, Alternate, Light, Transparent, Monochrome), secondary 45° diagonal calligraphic wordmarks, and official `saudi-riyal-symbol.svg`.
+- `logos/svg/` — Clean 148-anchor heritage cezve emblem SVGs (Main, Alternate, Light, Transparent, Monochrome) and official `saudi-riyal-symbol.svg`.
 - `logos/png-3000px/` — 14 high-resolution `3000×3000 px` PNGs (7 transparent + 7 solid-background colorways).
 - `menus/azim-al-kaif-menu-editable.pptx` — **Easiest for non-designers:** 4-slide A4 Portrait PowerPoint file (1 slide per color scheme) with plain clickable Arabic RTL text boxes & official Saudi Riyal icons; opens in Microsoft PowerPoint, Google Slides, Apple Keynote, LibreOffice, or Canva.
 - `menus/menu-data.json` + `menus/build_editable_menus.py` — Single source of truth for all menu items, prices, and calories; edit JSON and run the script to regenerate all 4 color schemes at once.
