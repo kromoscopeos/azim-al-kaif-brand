@@ -1,5 +1,7 @@
 # عازم الكيف (Azim Al-Kaif) — Brand Identity & Asset Handoff Specification
 
+**English** | [النسخة العربية (Arabic README)](README.ar.md)
+
 > **For AI Agents, Designers, and Print Shops:** Read this document before generating any design, website, packaging, menu, or social media post for **عازم الكيف**. All assets in this package are final, verified, and ready for direct use.
 
 ---
